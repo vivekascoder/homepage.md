@@ -2,7 +2,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
 }
 
 @theme inline {
@@ -12,15 +12,149 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+}
+
+/* Markdown styling */
+.prose {
+  font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5,
+.prose h6 {
+  font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+  font-weight: 600;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.prose h1 {
+  font-size: 2em;
+  border-bottom: 1px solid;
+  padding-bottom: 0.3em;
+}
+
+.prose h2 {
+  font-size: 1.5em;
+  border-bottom: 1px solid;
+  padding-bottom: 0.3em;
+}
+
+.prose p {
+  margin-bottom: 1em;
+  line-height: 1.6;
+}
+
+.prose ul,
+.prose ol {
+  margin-bottom: 1em;
+  padding-left: 2em;
+}
+
+.prose li {
+  margin-bottom: 0.5em;
+}
+
+.prose code {
+  font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.prose pre {
+  font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+  padding: 1em;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin-bottom: 1em;
+}
+
+.prose blockquote {
+  border-left: 4px solid;
+  padding-left: 1em;
+  margin-left: 0;
+  font-style: italic;
+}
+
+.prose a {
+  text-decoration: underline;
+}
+
+.prose table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 1em;
+}
+
+.prose th,
+.prose td {
+  border: 1px solid;
+  padding: 0.5em;
+  text-align: left;
+}
+
+.prose th {
+  font-weight: 600;
+}
+
+/* Dark mode styles */
+.prose-invert {
+  color: white;
+}
+
+.prose-invert h1,
+.prose-invert h2 {
+  border-bottom-color: white;
+}
+
+.prose-invert code {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.prose-invert pre {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.prose-invert blockquote {
+  border-left-color: white;
+}
+
+.prose-invert th,
+.prose-invert td {
+  border-color: white;
+}
+
+/* Light mode styles */
+.prose:not(.prose-invert) {
+  color: black;
+}
+
+.prose:not(.prose-invert) h1,
+.prose:not(.prose-invert) h2 {
+  border-bottom-color: black;
+}
+
+.prose:not(.prose-invert) code {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.prose:not(.prose-invert) pre {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.prose:not(.prose-invert) blockquote {
+  border-left-color: black;
+}
+
+.prose:not(.prose-invert) th,
+.prose:not(.prose-invert) td {
+  border-color: black;
 }
